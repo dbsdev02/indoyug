@@ -1,4 +1,5 @@
 import type { ImageAsset } from '../types';
+import { ssMedia } from './ssMedia';
 
 /**
  * Drawings and component close-ups cropped from the Indoyug product datasheets
@@ -307,4 +308,4 @@ export const datasheetMedia: Record<string, DatasheetMedia> = {
   },
 };
 
-export const getDatasheetMedia = (slug: string): DatasheetMedia | undefined => datasheetMedia[slug];
+export const getDatasheetMedia = (slug: string): DatasheetMedia | undefined => datasheetMedia[slug] ?? ssMedia[slug];

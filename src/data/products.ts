@@ -1,4 +1,5 @@
 import type { ImageAsset, Product } from '../types';
+import { ssProducts } from './ssProducts';
 
 /**
  * PRODUCT CATALOGUE
@@ -1164,26 +1165,6 @@ export const products: Product[] = [
     keywords: ['SS furniture', 'stainless steel lab furniture', 'cleanroom furniture'],
   },
   {
-    id: 'p-ss-trolleys',
-    slug: 'ss-trolleys',
-    name: 'Stainless Steel Trolleys',
-    category: 'ss-modular-furniture',
-    source: 'brochure-detailed',
-    shortDescription: 'SS trolleys in various designs with cleanroom-compatible casters.',
-    description: [
-      'Indoyug supplies SS trolleys in various designs for moving materials within cleanrooms and laboratories.',
-      'As part of the SS modular furniture range, trolleys are fully welded in SS 304 / 316L with electropolished finishes and cleanroom-compatible casters.',
-    ],
-    image: img('stainless-steel-modular-furniture.webp', 'Stainless steel multi-shelf trolleys alongside SS cabinets'),
-    gallery: [img('stainless-steel-modular-furniture.webp', 'SS trolleys shown with the modular furniture range', 'SS trolleys (left and right)')],
-    features: [{ title: 'Various designs' }, { title: 'Cleanroom-compatible casters' }, { title: 'Fully welded, electropolished SS' }],
-    applications: ['Material movement in cleanrooms', 'Laboratory logistics'],
-    specifications: [{ label: 'Material', value: 'SS 304 / 316L (SS modular furniture range)' }],
-    relatedProducts: ['ss-storage-cabinets', 'ss-slotted-angle-racks', 'stainless-steel-modular-furniture'],
-    industries: ['pharmaceutical-biotech', 'cleanroom-facilities', 'food-beverage', 'hospital-laboratories'],
-    keywords: ['trolley'],
-  },
-  {
     id: 'p-ss-cabinets',
     slug: 'ss-storage-cabinets',
     name: 'Stainless Steel Storage Cabinets',
@@ -1201,26 +1182,6 @@ export const products: Product[] = [
     specifications: [{ label: 'Material', value: 'SS 304 / 316L (SS modular furniture range)' }],
     relatedProducts: ['ss-modular-shelving-storage', 'ss-trolleys', 'garment-storage-cabinets'],
     industries: ['pharmaceutical-biotech', 'cleanroom-facilities', 'hospital-laboratories'],
-  },
-  {
-    id: 'p-ss-racks',
-    slug: 'ss-slotted-angle-racks',
-    image: stock('lab-shelving', 'Laboratory shelving racks with glassware'),
-    name: 'Slotted Angle Racks in SS Construction',
-    category: 'ss-modular-furniture',
-    source: 'brochure-listed',
-    shortDescription: 'Slotted angle racks in stainless steel construction for cleanroom storage.',
-    description: [
-      'Slotted angle racks in SS construction are listed in the Indoyug cleanroom furniture range, providing adjustable shelving in hygienic stainless steel.',
-      'Sizes and shelf counts are configured on request.',
-    ],
-    gallery: [],
-    features: [{ title: 'SS construction' }, { title: 'Configured on request' }],
-    applications: ['Cleanroom stores', 'Material staging areas'],
-    specifications: [],
-    relatedProducts: ['ss-modular-shelving-storage', 'ss-trolleys', 'ss-storage-cabinets'],
-    industries: ['pharmaceutical-biotech', 'cleanroom-facilities', 'food-beverage'],
-    keywords: ['rack', 'shelving'],
   },
   {
     id: 'p-ss-shelving',
@@ -1242,46 +1203,6 @@ export const products: Product[] = [
     industries: ['pharmaceutical-biotech', 'cleanroom-facilities', 'food-beverage'],
   },
   {
-    id: 'p-ss-workstations',
-    slug: 'ss-workstations',
-    name: 'Workstations in MS / SS Construction',
-    category: 'ss-modular-furniture',
-    source: 'brochure-listed',
-    shortDescription: 'Cleanroom workstations available in mild steel or stainless steel construction.',
-    description: [
-      'Workstations in MS or SS construction are part of the Indoyug cleanroom furniture range, engineered for sterile environments.',
-      'Material, size and configuration are specified per requirement.',
-    ],
-    image: { src: '/assets/manufacturing/stainless-steel-lab-benches.webp', alt: 'Long stainless steel laboratory workstations with sinks and overhead shelving', caption: 'SS workstations (brochure imagery)' },
-    gallery: [{ src: '/assets/manufacturing/stainless-steel-lab-benches.webp', alt: 'Stainless steel laboratory workstations', caption: 'SS workstations (brochure imagery)' }],
-    features: [{ title: 'MS or SS construction' }, { title: 'Configured per requirement' }],
-    applications: ['Cleanrooms', 'Laboratories', 'Packing and inspection areas'],
-    specifications: [],
-    relatedProducts: ['ss-visual-inspection-table', 'cross-over-bench', 'stainless-steel-modular-furniture'],
-    industries: ['pharmaceutical-biotech', 'cleanroom-facilities', 'food-beverage'],
-    keywords: ['SS table', 'work table'],
-  },
-  {
-    id: 'p-crossover',
-    slug: 'cross-over-bench',
-    image: stock('cleanroom-facility', 'Cleanroom corridor with seating benches and stainless steel tables'),
-    name: 'Cross Over Bench',
-    category: 'ss-modular-furniture',
-    source: 'brochure-listed',
-    shortDescription: 'Cross-over bench for cleanroom gowning areas, separating clean and less-clean sides.',
-    description: [
-      'Cross-over benches are used in gowning and change areas so personnel can change footwear while moving from one side to the other.',
-      'Listed in the Indoyug cleanroom furniture range; size and material are specified on request.',
-    ],
-    gallery: [],
-    features: [{ title: 'For gowning / change areas' }, { title: 'Specified on request' }],
-    applications: ['Gowning rooms', 'Change rooms'],
-    specifications: [],
-    relatedProducts: ['garment-storage-cabinets', 'air-shower', 'ss-stools-and-chairs'],
-    industries: ['pharmaceutical-biotech', 'cleanroom-facilities', 'food-beverage'],
-    keywords: ['crossover bench', 'gowning bench'],
-  },
-  {
     id: 'p-ss-inspection',
     slug: 'ss-visual-inspection-table',
     image: stock('metal-inspection', 'Technician inspecting a machined metal part at a workstation'),
@@ -1300,25 +1221,9 @@ export const products: Product[] = [
     relatedProducts: ['ss-workstations', 'ss-stools-and-chairs', 'stainless-steel-modular-furniture'],
     industries: ['pharmaceutical-biotech', 'food-beverage'],
   },
-  {
-    id: 'p-ss-stools',
-    slug: 'ss-stools-and-chairs',
-    image: stock('lab-stools', 'Laboratory benches with stools'),
-    name: 'Stools & Chairs in SS Construction',
-    category: 'ss-modular-furniture',
-    source: 'brochure-listed',
-    shortDescription: 'Stainless steel stools and chairs for cleanroom use.',
-    description: [
-      'Stools and chairs in SS construction are listed in the Indoyug cleanroom furniture range for seating inside sterile environments.',
-      'Designs are confirmed on request.',
-    ],
-    gallery: [],
-    features: [{ title: 'SS construction' }],
-    applications: ['Cleanroom workstations', 'Inspection areas'],
-    specifications: [],
-    relatedProducts: ['laboratory-chairs-and-stools', 'ss-workstations', 'ss-visual-inspection-table'],
-    industries: ['pharmaceutical-biotech', 'cleanroom-facilities'],
-  },
+
+  /* SS 304 range with full datasheets — see ssProducts.ts */
+  ...ssProducts,
 
   /* ──────── CLEANROOM SOLUTIONS ──────── */
   {
