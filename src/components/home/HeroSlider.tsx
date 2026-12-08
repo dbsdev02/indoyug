@@ -16,7 +16,7 @@ type Slide = {
 
 const slides: Slide[] = [
   {
-    image: '/assets/projects/microbiology-cleanroom-lab.webp',
+    image: '/assets/hero/hero-cleanroom-operator.webp',
     position: 'object-[70%_center]',
     eyebrow: 'Cleanroom · Laboratory · HVAC',
     title: 'Engineered Cleanroom & Laboratory Solutions',
@@ -25,7 +25,7 @@ const slides: Slide[] = [
     secondary: { label: 'Explore Our Products', to: '/products' },
   },
   {
-    image: '/assets/brand/hero-cleanroom-lab.webp',
+    image: '/assets/hero/hero-cleanroom-equipment.webp',
     position: 'object-[65%_center]',
     eyebrow: 'Cleanroom equipment',
     title: 'Air showers, pass boxes, LAF units & biosafety cabinets',
@@ -34,7 +34,7 @@ const slides: Slide[] = [
     secondary: { label: 'Request a Quote', to: '/request-a-quote' },
   },
   {
-    image: '/assets/products/laboratory-furniture-island-bench.webp',
+    image: '/assets/hero/hero-laboratory-furniture.webp',
     position: 'object-center',
     eyebrow: 'Laboratory furniture',
     title: 'Modular laboratory furniture, built to your layout',
@@ -43,7 +43,7 @@ const slides: Slide[] = [
     secondary: { label: 'Request a Quote', to: '/request-a-quote' },
   },
   {
-    image: '/assets/manufacturing/stainless-steel-lab-benches.webp',
+    image: '/assets/hero/hero-stainless-steel-cleanroom.webp',
     position: 'object-center',
     eyebrow: 'Stainless steel fabrication',
     title: 'Crevice-free SS 304 / 316L modular furniture',
@@ -52,7 +52,7 @@ const slides: Slide[] = [
     secondary: { label: 'SS furniture range', to: '/products/stainless-steel-modular-furniture' },
   },
   {
-    image: '/assets/projects/cleanroom-process-facility.webp',
+    image: '/assets/hero/hero-turnkey-facility.webp',
     position: 'object-center',
     eyebrow: 'Turnkey projects',
     title: 'From first drawing to final handover',
