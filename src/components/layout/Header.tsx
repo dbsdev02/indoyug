@@ -65,7 +65,7 @@ export function Header() {
       {/* Utility bar */}
       <div className="hidden bg-brand-950 text-[13px] text-white/75 md:block">
         <div className="container flex h-9 items-center justify-between">
-          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-white/55">Cleanroom · Laboratory · HVAC — Umbergaon, Gujarat</p>
+          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-white/55">Cleanroom · Laboratory · SS Furniture — Umbergaon, Gujarat</p>
           <div className="flex items-center gap-5">
             {company.phones.map((p) => (
               <a key={p.tel} href={`tel:${p.tel}`} className="flex items-center gap-1.5 hover:text-white"><Phone className="h-3.5 w-3.5" aria-hidden />{p.display}</a>
@@ -79,7 +79,7 @@ export function Header() {
       <header ref={headerRef} className={cn('sticky top-0 z-50 bg-white transition-shadow duration-200', scrolled || open ? 'shadow-[0_1px_0_#DCE4EC,0_8px_24px_-16px_rgba(8,42,82,.25)]' : 'border-b border-surface-line')}>
         <div className={cn('container flex items-center gap-6 transition-[height] duration-200', scrolled ? 'h-16' : 'h-[76px]')}>
           <Link to="/" className="shrink-0" aria-label="Indoyug Clean Tech LLP — home">
-            <img src={company.logo} alt="Indoyug Clean Tech LLP" width={551} height={193} className={cn('w-auto transition-[height] duration-200', scrolled ? 'h-10' : 'h-12')} />
+            <img src={company.logo} alt="Indoyug Clean Tech LLP" width={800} height={287} className={cn('w-auto transition-[height] duration-200', scrolled ? 'h-11' : 'h-14')} />
           </Link>
 
           <nav aria-label="Main" className="ml-auto hidden xl:block">

@@ -28,7 +28,7 @@ export const industries: Industry[] = [
       { title: 'Entry decontamination', text: 'Air showers and mist showers with interlocked doors.' },
       { title: 'Controlled material transfer', text: 'Static pass boxes and HEPA-purged dynamic pass boxes.' },
       { title: 'Clean work zones', text: 'Horizontal and vertical LAF units and Class II Type A2 biosafety cabinets.' },
-      { title: 'Cleanroom furniture', text: 'Electropolished SS 304 / 316L trolleys, cabinets and racks.' },
+      { title: 'Cleanroom furniture', text: 'Polished SS 304 / 316L trolleys, cabinets and racks.' },
     ],
     products: ['air-shower', 'mist-shower', 'dynamic-pass-box', 'static-pass-box', 'laminar-air-flow-units', 'biosafety-cabinets', 'cleanroom-doors', 'stainless-steel-modular-furniture'],
     image: { src: '/assets/industries/pharmaceutical-chemical.webp', alt: 'Operator in cleanroom gown working at pharmaceutical process equipment' },
@@ -160,14 +160,14 @@ export const industries: Industry[] = [
     shortName: 'Cleanroom Facilities',
     brochureListed: true,
     hasDetailPage: true,
-    summary: 'Doors, pass boxes, entry systems, furniture, HVAC and ducting for new and upgraded cleanrooms.',
+    summary: 'Doors, pass boxes, entry systems, furniture and airflow equipment for new and upgraded cleanrooms.',
     intro: [
       'A cleanroom performs only as well as its weakest interface — doors, pass-throughs, entry systems and air handling all have to work together.',
-      'Indoyug brings cleanroom equipment, furniture and HVAC under one roof, and delivers turnkey cleanroom projects from planning and design through installation and support.',
+      'Indoyug brings cleanroom equipment and furniture under one roof, and delivers turnkey cleanroom projects from planning and design through installation and support.',
     ],
     challenges: [
       { title: 'Pressure and airtightness', text: 'Doors and hatches must hold room pressure.' },
-      { title: 'Coordinating many suppliers', text: 'Separate vendors for HVAC, doors and furniture slow projects down.' },
+      { title: 'Coordinating many suppliers', text: 'Separate vendors for equipment, doors and furniture slow projects down.' },
       { title: 'Cleanable interiors', text: 'Everything inside must be easy to clean.' },
     ],
     solutions: [

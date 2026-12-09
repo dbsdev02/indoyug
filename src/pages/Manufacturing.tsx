@@ -14,7 +14,7 @@ const capabilities = [
   { icon: Layers, title: 'Modular laboratory furniture', text: 'Wall and island benches, sink units, storage, mobile units and anti-vibration tables engineered for durable construction and easy-to-maintain surfaces.' },
   { icon: Wind, title: 'Cleanroom equipment assembly', text: 'Air showers, mist showers, static and dynamic pass boxes, laminar air flow units and Class II Type A2 biosafety cabinets.' },
   { icon: PenTool, title: 'Custom product engineering', text: 'Planning and designing to your layout. Products are fully customisable — standard and custom sizes, configurations and options.' },
-  { icon: Sparkles, title: 'Finishing & fabrication quality', text: 'Mirror or matte electropolished finishes on SS furniture; powder-coated finishes available as an option on selected equipment.' },
+  { icon: Sparkles, title: 'Finishing & fabrication quality', text: 'Mirror or matte polished finishes on SS furniture; powder-coated finishes available as an option on selected equipment.' },
   { icon: ClipboardCheck, title: 'Inspection & testing', text: 'Every unit is factory tested and ships with full FAT documentation and calibration records, as stated in the Indoyug brochure.' },
   { icon: Ruler, title: 'Project-specific manufacturing', text: 'Equipment and furniture manufactured to the dimensions and configuration your project requires, including custom dimensions on request.' },
   { icon: Cog, title: 'Quality control & documentation', text: 'FAT documentation and calibration records accompany supplied units. Details of documentation per product are shared at quotation stage.' },
@@ -32,7 +32,7 @@ export default function Manufacturing() {
   const crumbs = [{ label: 'Manufacturing' }];
   return (
     <>
-      <SEO title="Manufacturing Capabilities — SS Fabrication, Cleanroom Equipment, Lab Furniture" description="Indoyug manufacturing: stainless steel fabrication (SS 304/316L, electropolished), cleanroom equipment assembly, modular laboratory furniture, custom engineering and factory testing with FAT documentation." path="/manufacturing" jsonLd={breadcrumbJsonLd(company.siteUrl, crumbs)} />
+      <SEO title="Manufacturing Capabilities — SS Fabrication, Cleanroom Equipment, Lab Furniture" description="Indoyug manufacturing: stainless steel fabrication (SS 304/316L, polished), cleanroom equipment assembly, modular laboratory furniture, custom engineering and factory testing with FAT documentation." path="/manufacturing" jsonLd={breadcrumbJsonLd(company.siteUrl, crumbs)} />
       <PageHero crumbs={crumbs} eyebrow="Manufacturing capabilities" title="Fabricated, assembled and tested in-house" intro="High-quality manufacturing and precision engineering for cleanroom equipment, laboratory furniture and stainless steel modular furniture." image={{ src: '/assets/manufacturing/stainless-steel-lab-benches.webp', alt: '' }} />
 
       <section className="py-16 md:py-20">

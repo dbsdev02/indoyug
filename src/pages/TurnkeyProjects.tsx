@@ -15,7 +15,6 @@ const phases: { title: string; text: string; who: Who; note?: string }[] = [
   { title: 'Layout & design coordination', text: 'Planning and designing the cleanroom or laboratory layout, coordinated with your architects and consultants.', who: 'Indoyug' },
   { title: 'Equipment & furniture selection', text: 'Selecting entry systems, pass boxes, doors, LAF units, biosafety cabinets, laboratory and SS furniture.', who: 'Indoyug' },
   { title: 'Manufacturing & customisation', text: 'Manufacturing equipment and furniture to standard or custom dimensions, with factory testing and FAT documentation.', who: 'Indoyug' },
-  { title: 'HVAC systems', text: 'HVAC, airflow and ducting for the controlled areas.', who: 'Scope-dependent', note: 'Delivered under one roof; any specialist partners are named in the proposal.' },
   { title: 'Installation & commissioning', text: 'On-site installation of supplied systems.', who: 'Scope-dependent', note: 'Installation is offered; commissioning scope is confirmed per project.' },
   { title: 'Validation', text: 'Validation of supplied systems as part of project handover.', who: 'Scope-dependent', note: 'Validation is offered; protocols and any third-party testing are agreed per project.' },
   { title: 'After-sales support', text: 'Support once your facility is operational.', who: 'Indoyug' },
@@ -25,8 +24,8 @@ export default function TurnkeyProjects() {
   const crumbs = [{ label: 'Turnkey Projects' }];
   return (
     <>
-      <SEO title="Cleanroom, HVAC & Laboratory Turnkey Projects" description="Indoyug delivers HVAC, cleanroom and laboratory turnkey projects under one roof — planning, design, equipment, furniture, installation, validation and after-sales support." path="/turnkey-projects" jsonLd={breadcrumbJsonLd(company.siteUrl, crumbs)} />
-      <PageHero crumbs={crumbs} eyebrow="Turnkey projects" title="HVAC, cleanroom and laboratory projects — under one roof" intro="From initial consultation and design through installation, validation and after-sales support: end-to-end project ownership for demanding critical environments." image={{ src: '/assets/projects/cleanroom-process-facility.webp', alt: '' }} />
+      <SEO title="Cleanroom & Laboratory Turnkey Projects" description="Indoyug delivers cleanroom and laboratory turnkey projects under one roof — planning, design, equipment, furniture, installation, validation and after-sales support." path="/turnkey-projects" jsonLd={breadcrumbJsonLd(company.siteUrl, crumbs)} />
+      <PageHero crumbs={crumbs} eyebrow="Turnkey projects" title="Cleanroom and laboratory projects — under one roof" intro="From initial consultation and design through installation, validation and after-sales support: end-to-end project ownership for demanding critical environments." image={{ src: '/assets/projects/cleanroom-process-facility.webp', alt: '' }} />
 
       <section className="py-16 md:py-20">
         <div className="container">

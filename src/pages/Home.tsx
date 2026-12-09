@@ -18,11 +18,11 @@ import { company, brochurePillars } from '../data/company';
 const credentials = [
   { value: company.yearsExperience, label: 'Years of industry experience', icon: BadgeCheck },
   { value: '100%', label: 'Factory tested, with FAT documentation & calibration records', icon: ClipboardCheck },
-  { value: '3-in-1', label: 'HVAC, cleanroom & laboratory turnkey projects under one roof', icon: Layers },
+  { value: '3-in-1', label: 'Cleanroom, laboratory & SS furniture turnkey projects under one roof', icon: Layers },
   { value: 'Custom', label: 'Standard and custom sizes across the range', icon: Ruler },
 ];
 
-const marquee = ['Air showers', 'Mist showers', 'Pass boxes', 'Cleanroom doors', 'Laminar air flow units', 'Biosafety cabinets', 'Fume hoods', 'Laboratory furniture', 'SS modular furniture', 'HVAC & turnkey projects'];
+const marquee = ['Air showers', 'Mist showers', 'Pass boxes', 'Cleanroom doors', 'Laminar air flow units', 'Biosafety cabinets', 'Fume hoods', 'Laboratory furniture', 'SS modular furniture', 'Turnkey projects'];
 
 const process = [
   { n: '01', title: 'Consultation & design', text: 'Planning and designing around your process, room data and layout.' },
@@ -33,7 +33,7 @@ const process = [
 ];
 
 const capabilities = [
-  { icon: Factory, title: 'Stainless steel fabrication', text: 'Crevice-free, fully welded SS 304 / 316L furniture with mirror or matte electropolished finishes.' },
+  { icon: Factory, title: 'Stainless steel fabrication', text: 'Crevice-free, fully welded SS 304 / 316L furniture with mirror or matte polished finishes.' },
   { icon: Wind, title: 'Cleanroom equipment assembly', text: 'Air showers, mist showers, pass boxes, LAF units and biosafety cabinets.' },
   { icon: Wrench, title: 'Modular laboratory furniture', text: 'Benches, sink units, fume hoods, storage and anti-vibration tables.' },
   { icon: ClipboardCheck, title: 'Testing & documentation', text: 'Factory testing with FAT documentation and calibration records.' },
@@ -44,7 +44,7 @@ export default function Home() {
     <>
       <SEO
         title="Indoyug Clean Tech LLP | Cleanroom Equipment & Laboratory Furniture Manufacturer in India"
-        description="Manufacturer of cleanroom equipment, laboratory furniture and stainless steel modular furniture — air showers, pass boxes, LAF units, biosafety cabinets, fume hoods — plus cleanroom, HVAC and lab turnkey projects. Umbergaon, Gujarat."
+        description="Manufacturer of cleanroom equipment, laboratory furniture and stainless steel modular furniture — air showers, pass boxes, LAF units, biosafety cabinets, fume hoods — plus cleanroom and lab turnkey projects. Umbergaon, Gujarat."
         path="/"
         jsonLd={[organizationJsonLd(), { '@context': 'https://schema.org', '@type': 'WebSite', name: company.name, url: company.siteUrl, potentialAction: { '@type': 'SearchAction', target: `${company.siteUrl}/search?q={search_term_string}`, 'query-input': 'required name=search_term_string' } }]}
       />
@@ -86,7 +86,7 @@ export default function Home() {
       {/* 7 PRODUCT CATEGORIES */}
       <section className="bg-surface py-20 md:py-24">
         <div className="container">
-          <SectionHeading eyebrow="Product range" title="Four product families. One manufacturing partner." intro="From personnel entry systems to fume hoods and electropolished SS furniture — specify, configure and source the complete controlled-environment package from Indoyug."
+          <SectionHeading eyebrow="Product range" title="Four product families. One manufacturing partner." intro="From personnel entry systems to fume hoods and polished SS furniture — specify, configure and source the complete controlled-environment package from Indoyug."
             action={<Link to="/products" className="btn-outline">View all products <ArrowRight className="h-4 w-4" aria-hidden /></Link>} />
           <div className="grid gap-px overflow-hidden rounded border border-surface-line bg-surface-line sm:grid-cols-2 lg:grid-cols-4">
             {categories.map((c, i) => (
@@ -154,7 +154,7 @@ export default function Home() {
       <section className="py-20 md:py-24">
         <div className="container grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <SectionHeading eyebrow="Why Indoyug" title="Extraordinary service in HVAC, cleanrooms and laboratory projects — under one roof" className="mb-6" />
+            <SectionHeading eyebrow="Why Indoyug" title="Extraordinary service in cleanroom and laboratory projects — under one roof" className="mb-6" />
             <p className="text-lg leading-relaxed text-ink-soft">With {company.yearsExperience} years of industry experience, Indoyug takes ownership from initial consultation and design through installation, validation and after-sales support.</p>
           </div>
           <ul className="grid gap-px self-start overflow-hidden rounded border border-surface-line bg-surface-line sm:grid-cols-2 lg:col-span-7">

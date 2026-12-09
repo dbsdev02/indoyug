@@ -21,15 +21,15 @@ export const faqGroups: FaqGroup[] = [
     items: [
       { verified: true, q: 'What laboratory furniture do you offer?', a: 'Wall benches, island benches, corner sink units, laboratory sink units, fume hoods, storage cabinets, mobile storage units, wall benches with overhead shelves, laboratory chairs and stools, laboratory accessories and anti-vibration tables.' },
       { verified: true, q: 'Which fume hood types are available?', a: 'Bench-top, walk-in and ductless fume hoods, plus customised designs for specialised applications.' },
-      { verified: true, q: 'Do you deliver complete laboratories?', a: 'Yes. The brochure lists chemical testing laboratory turnkey projects, and HVAC, cleanroom and laboratory turnkey projects under one roof.' },
+      { verified: true, q: 'Do you deliver complete laboratories?', a: 'Yes. The brochure lists chemical testing laboratory turnkey projects, and cleanroom and laboratory turnkey projects under one roof.' },
     ],
   },
   {
     id: 'materials',
     title: 'Materials & construction',
     items: [
-      { verified: true, q: 'Which materials are used?', a: 'It depends on the product. Examples from the brochure: mist showers in SS 304 / 316; air showers in SS 304 / SS 316 or powder-coated GI; dynamic pass boxes in SS 304 / 316; modular furniture in SS 304 / 316L with electropolished finish; workstations in MS or SS; ducting in SS or GI; anti-vibration tables with granite or engineered stone tops on an MS frame.' },
-      { verified: true, q: 'How is the stainless steel furniture finished?', a: 'Modular SS furniture is crevice-free and fully welded, with mirror or matte electropolished finishes and cleanroom-compatible casters and fittings.' },
+      { verified: true, q: 'Which materials are used?', a: 'It depends on the product. Examples from the brochure: mist showers in SS 304 / 316; air showers in SS 304 / SS 316 or powder-coated GI; dynamic pass boxes in SS 304 / 316; modular furniture in SS 304 / 316L with polished finish; workstations in MS or SS; ducting in SS or GI; anti-vibration tables with granite or engineered stone tops on an MS frame.' },
+      { verified: true, q: 'How is the stainless steel furniture finished?', a: 'Modular SS furniture is crevice-free and fully welded, with mirror or matte polished finishes and cleanroom-compatible casters and fittings.' },
     ],
   },
   {

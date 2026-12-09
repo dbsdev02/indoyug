@@ -45,7 +45,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
             initial={reduce ? false : { x: '100%' }} animate={{ x: 0 }} exit={reduce ? undefined : { x: '100%' }} transition={{ type: 'tween', duration: 0.22 }}
             className="absolute inset-y-0 right-0 flex w-full max-w-sm flex-col bg-white shadow-lift">
             <div className="flex h-16 items-center justify-between border-b border-surface-line px-5">
-              <img src={company.logo} alt="Indoyug Clean Tech LLP" className="h-9 w-auto" />
+              <img src={company.logo} alt="Indoyug Clean Tech LLP" className="h-11 w-auto" />
               <button ref={closeRef} type="button" onClick={onClose} className="rounded p-2 hover:bg-surface" aria-label="Close menu"><X className="h-6 w-6" aria-hidden /></button>
             </div>
             <nav aria-label="Mobile" className="scrollbar-thin flex-1 overflow-y-auto px-5 py-2">

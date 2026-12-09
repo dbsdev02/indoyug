@@ -23,9 +23,9 @@ export function Footer() {
       <div className="container relative">
         <div className="grid gap-10 border-b border-white/10 py-14 md:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <img src={company.logoWhite} alt="Indoyug Clean Tech LLP" className="h-12 w-auto" loading="lazy" />
+            <img src={company.logoWhite} alt="Indoyug Clean Tech LLP" className="h-14 w-auto" loading="lazy" />
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed">
-              Cleanroom equipment, laboratory furniture, stainless steel modular furniture and HVAC — with cleanroom and laboratory turnkey projects under one roof.
+              Cleanroom equipment, laboratory furniture, stainless steel modular furniture — with cleanroom and laboratory turnkey projects under one roof.
             </p>
             <Link to="/request-a-quote" className="btn-accent mt-6">Request a Quote <ArrowRight className="h-4 w-4" aria-hidden /></Link>
           </div>
