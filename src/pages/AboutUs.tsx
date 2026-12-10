@@ -67,7 +67,7 @@ export default function AboutUs() {
           <div>
             <SectionHeading eyebrow="Quality & customisation" title="Built to your requirement, tested before dispatch" className="mb-6" />
             <ul className="space-y-3">
-              {['Every unit factory tested, shipping with FAT documentation and calibration records (per brochure)', 'Standard and custom sizes across the product range', 'Choice of materials: SS 304 / 316 / 316L, MS, powder-coated GI depending on product', 'Mirror or matte epolished finishes on SS modular furniture'].map((t) => (
+              {['Every unit factory tested, shipping with FAT documentation and calibration records (per brochure)', 'Standard and custom sizes across the product range', 'Choice of materials: SS 304 / 316 / 316L, MS, powder-coated GI depending on product', 'Mirror or matte polished finishes on SS modular furniture'].map((t) => (
                 <li key={t} className="flex gap-3"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand-500" aria-hidden /><span className="text-[16px]">{t}</span></li>
               ))}
             </ul>

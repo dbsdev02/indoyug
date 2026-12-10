@@ -2,7 +2,7 @@ import type { ImageAsset, Product, Specification } from '../types';
 
 /**
  * Stainless steel (SS 304) cleanroom & laboratory furniture — content transcribed from the
- * Indoyug SS 304 datasheets (public/assets/products/ss clean room furniture).
+ * Indoyug SS 304 datasheets (originals in source-images/ss-datasheet-originals).
  * Photos, drawings and component close-ups are cropped from those datasheets into /assets/products/ss.
  */
 const D = '/assets/products/ss';

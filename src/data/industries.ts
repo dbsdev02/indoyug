@@ -56,7 +56,7 @@ export const industries: Industry[] = [
       { title: 'Turnkey laboratories', text: 'Complete chemical testing laboratory projects.' },
     ],
     products: ['fume-hoods', 'corner-sink-units', 'laboratory-sink-units', 'laboratory-storage-cabinets', 'laboratory-furniture', 'mist-shower'],
-    image: { src: '/assets/products/fume-hood.webp', alt: 'Laboratory fume hood with sash and base cabinets' },
+    image: { src: '/assets/products/indoyug/fume-hood.webp', alt: 'Laboratory fume hood with sash and base cabinets' },
   },
   {
     slug: 'research-laboratories',

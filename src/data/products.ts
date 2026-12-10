@@ -44,7 +44,6 @@ export const products: Product[] = [
     image: img('mist-shower.webp', 'Indoyug stainless steel mist shower with glazed doors, control panel and floor grating'),
     gallery: [
       img('mist-shower.webp', 'Mist shower installed at a cleanroom entry', 'Mist shower at cleanroom entry'),
-      img('mist-shower-front-view.webp', 'Front view of the mist shower chamber', 'Front view'),
       img('mist-shower-inside-view.webp', 'Inside view showing fine mist nozzles on the chamber walls', 'Inside view — mist nozzles'),
       img('mist-shower-control-panel.webp', 'Mist shower control panel with touchscreen and emergency stop', 'Control panel'),
       img('mist-shower-interlock-doors.webp', 'Interlocked double doors of the mist shower', 'Interlock between 2 doors'),
@@ -481,7 +480,7 @@ export const products: Product[] = [
       'It offers personnel, product and environmental protection through HEPA filtered air, inward airflow and downflow laminar air circulation as per NSF/ANSI 49 or EN 12469 standards.',
     ],
     image: ds('biosafety-cabinet-class-ii', 'Indoyug Class II biosafety cabinet with digital display and stainless work surface'),
-    gallery: [...dsPair('biosafety-cabinet-class-ii', 'Class II biosafety cabinet', 'Indoyug Class II biosafety cabinet'), ...dsPair('biosafety-cabinet-alt', 'Biosafety cabinet (BSC)', 'Indoyug biosafety cabinet'), img('biosafety-cabinet-class-ii-a2.webp', 'Class II Type A2 biosafety cabinet', 'Class II Type A2 biosafety cabinet')],
+    gallery: [...dsPair('biosafety-cabinet-class-ii', 'Class II biosafety cabinet', 'Indoyug Class II biosafety cabinet'), ...dsPair('biosafety-cabinet-alt', 'Biosafety cabinet (BSC)', 'Indoyug biosafety cabinet')],
     features: [
       { title: 'Class II Type A2 as per NSF/ANSI 49 / EN 12469' },
       { title: 'HEPA H14 filters for supply and exhaust', text: '99.995% at 0.3 µm.' },
@@ -539,8 +538,6 @@ export const products: Product[] = [
     ],
     image: ds('vertical-laminar-airflow', 'Indoyug vertical laminar airflow cabinet in stainless steel'),
     gallery: [...dsPair('vertical-laminar-airflow', 'Vertical laminar airflow (VAF)', 'Indoyug vertical laminar airflow cabinet'), ...dsPair('vertical-laminar-cleanbench', 'Vertical laminar flow clean bench (VALF)', 'Indoyug vertical laminar flow clean bench'),
-      img('laminar-air-flow-unit.webp', 'Indoyug LF series laminar air flow unit', 'LF series laminar air flow unit'),
-      img('laminar-air-flow-unit-alt.webp', 'Laminar air flow unit with sash and stand', 'Laminar air flow unit'),
     ],
     features: [
       { title: 'ISO Class 5 (Class 100) clean air at working zone' },
@@ -605,9 +602,9 @@ export const products: Product[] = [
     gallery: [
       img('laboratory-furniture-island-bench.webp', 'Island and wall laboratory benches with reagent shelving', 'Laboratory furniture installation'),
       img('laboratory-furniture-range.webp', 'Laboratory bench with overhead reagent rack', 'Laboratory bench'),
-      img('corner-sink-unit.webp', 'Corner sink unit', 'Corner sink unit'),
-      img('lab-sink-unit.webp', 'Laboratory sink unit', 'Lab sink unit'),
-      img('storage-cabinet.webp', 'Glazed laboratory storage cabinet', 'Storage cabinet'),
+      ds('corner-sink-unit', 'Corner sink unit', 'Corner sink unit'),
+      ds('laboratory-sink-unit', 'Laboratory sink unit', 'Lab sink unit'),
+      ds('glassware-storage-cabinet', 'Glazed laboratory storage cabinet', 'Storage cabinet'),
     ],
     features: [
       { title: 'Durable, ergonomic and modular designs' },
@@ -743,7 +740,7 @@ export const products: Product[] = [
       'Manufactured from high-quality GI / MS with durable powder coating, it provides a chemical-resistant, hygienic and ergonomic solution for general laboratory operations.',
     ],
     image: ds('corner-sink-unit', 'Indoyug L-shaped corner sink unit with dark worktop and blue cabinets'),
-    gallery: [...dsPair('corner-sink-unit', 'Corner sink unit', 'Indoyug corner sink unit'), img('corner-sink-unit.webp', 'Corner sink unit', 'Corner sink unit')],
+    gallery: [...dsPair('corner-sink-unit', 'Corner sink unit', 'Indoyug corner sink unit')],
     features: [
       { title: 'Space-saving corner (L-shaped) design' },
       { title: 'Durable GI / MS construction with powder coating' },
@@ -784,7 +781,7 @@ export const products: Product[] = [
       'It is manufactured from high-quality GI / MS with powder coating, designed for wet area operations in pharma, chemical, biotech, R&D and QC laboratories. A stainless steel sink unit is also offered in the cleanroom furniture range.',
     ],
     image: ds('laboratory-sink-unit', 'Indoyug laboratory sink unit with gooseneck tap and blue cabinets'),
-    gallery: [...dsPair('laboratory-sink-unit', 'Laboratory sink unit', 'Indoyug laboratory sink unit'), img('lab-sink-unit.webp', 'Laboratory sink unit', 'Lab sink unit')],
+    gallery: [...dsPair('laboratory-sink-unit', 'Laboratory sink unit', 'Indoyug laboratory sink unit')],
     features: [
       { title: 'Robust GI / MS construction with powder coating' },
       { title: 'Chemical and corrosion resistant finish' },
@@ -825,7 +822,7 @@ export const products: Product[] = [
       'Built in GI / MS with epoxy powder coating, it combines a vertical sliding toughened-glass sash, three-point baffle system and aerofoil for uniform airflow. Bench-top, walk-in and ductless types are available, along with customised designs for specialised applications.',
     ],
     image: ds('fume-hood', 'Indoyug fume hood with sliding sash, service valves and base cabinets'),
-    gallery: [...dsPair('fume-hood', 'Fume hood', 'Indoyug fume hood'), img('fume-hood.webp', 'Indoyug fume hood', 'Fume hood')],
+    gallery: [...dsPair('fume-hood', 'Fume hood', 'Indoyug fume hood')],
     features: [
       { title: 'Efficient and safe removal of chemical vapours and fumes' },
       { title: 'Vertical sliding sash with toughened safety glass' },
@@ -927,7 +924,7 @@ export const products: Product[] = [
       'The range also includes File Storage Cabinets for files, documents and records; compact, wall-mounted Overhead Cabinets; and Display Cabinets that safely display and store glassware, samples and accessories with clear visibility and cleanroom compatibility.',
     ],
     image: ds('glassware-storage-cabinet', 'Indoyug glassware storage cabinets with glazed blue doors'),
-    gallery: [...dsPair('glassware-storage-cabinet', 'Glassware storage cabinet', 'Indoyug glassware storage cabinet'), ...dsPair('chemical-storage-cabinet', 'Chemical storage cabinet', 'Indoyug chemical storage cabinet'), ...dsPair('file-storage-cabinet', 'File storage cabinet', 'Indoyug file storage cabinet'), ...dsPair('overhead-cabinet', 'Overhead cabinet', 'Indoyug wall-mounted overhead cabinet'), ...dsPair('display-cabinet', 'Display cabinet', 'Indoyug laboratory display cabinet'), img('storage-cabinet.webp', 'Laboratory storage cabinet', 'Storage cabinet')],
+    gallery: [...dsPair('glassware-storage-cabinet', 'Glassware storage cabinet', 'Indoyug glassware storage cabinet'), ...dsPair('chemical-storage-cabinet', 'Chemical storage cabinet', 'Indoyug chemical storage cabinet'), ...dsPair('file-storage-cabinet', 'File storage cabinet', 'Indoyug file storage cabinet'), ...dsPair('overhead-cabinet', 'Overhead cabinet', 'Indoyug wall-mounted overhead cabinet'), ...dsPair('display-cabinet', 'Display cabinet', 'Indoyug laboratory display cabinet')],
     features: [
       { title: 'Sturdy GI / MS construction with powder coating' },
       { title: 'Full view toughened glass doors for easy visibility', text: '4 – 5 mm toughened glass.' },

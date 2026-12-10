@@ -60,7 +60,7 @@ export const articles: Article[] = [
     date: '2026-10-23',
     readingMinutes: 5,
     reviewStatus: 'pending-review',
-    image: { src: '/assets/products/biosafety-cabinet-class-ii-a2.webp', alt: 'Class II Type A2 biosafety cabinet' },
+    image: { src: '/assets/products/indoyug/biosafety-cabinet-class-ii.webp', alt: 'Class II Type A2 biosafety cabinet' },
     relatedProducts: ['laminar-air-flow-units', 'biosafety-cabinets'],
     sections: [
       {

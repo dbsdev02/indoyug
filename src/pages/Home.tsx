@@ -95,7 +95,7 @@ export default function Home() {
                   <span className="absolute inset-x-0 top-0 z-10 h-[3px] origin-left scale-x-0 bg-brand-500 transition-transform duration-500 group-hover:scale-x-100" aria-hidden />
                   <div className="sheen relative aspect-[16/10] overflow-hidden bg-gradient-to-b from-surface to-white">
                     {c.image && <img src={c.image} alt="" loading="lazy" className="h-full w-full object-contain p-6 transition-transform duration-700 group-hover:-translate-y-1 group-hover:scale-[1.07]" />}
-                    <span className="absolute left-5 top-4 font-mono text-xs text-brand-500">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="absolute left-4 top-3 z-10 rounded bg-white/90 px-1.5 py-0.5 font-mono text-xs text-brand-500">{String(i + 1).padStart(2, '0')}</span>
                   </div>
                   <div className="flex flex-1 flex-col border-t border-surface-line p-6">
                     <h3 className="flex items-center justify-between text-xl font-bold group-hover:text-brand-700">{c.name}<ArrowRight className="h-5 w-5 text-brand-500 transition-transform group-hover:translate-x-1" aria-hidden /></h3>
