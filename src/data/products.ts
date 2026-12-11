@@ -1148,7 +1148,7 @@ export const products: Product[] = [
   {
     id: 'p-ss-inspection',
     slug: 'ss-visual-inspection-table',
-    image: stock('metal-inspection', 'Technician inspecting a machined metal part at a workstation'),
+    image: img('ss/ss-visual-inspection-table.webp', 'Indoyug stainless steel visual inspection table with illuminated inspection panel'),
     name: 'SS Visual Inspection Table',
     category: 'ss-modular-furniture',
     source: 'brochure-listed',
