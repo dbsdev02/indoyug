@@ -30,7 +30,7 @@ export const industries: Industry[] = [
       { title: 'Clean work zones', text: 'Horizontal and vertical LAF units and Class II Type A2 biosafety cabinets.' },
       { title: 'Cleanroom furniture', text: 'Polished SS 304 / 316L trolleys, cabinets and racks.' },
     ],
-    products: ['air-shower', 'mist-shower', 'dynamic-pass-box', 'static-pass-box', 'laminar-air-flow-units', 'biosafety-cabinets', 'cleanroom-doors', 'stainless-steel-modular-furniture'],
+    products: ['air-shower', 'mist-shower', 'dynamic-pass-box', 'static-pass-box', 'laminar-air-flow-units', 'biosafety-cabinets', 'cleanroom-doors', 'ss-trolleys'],
     image: { src: '/assets/industries/pharmaceutical-chemical.webp', alt: 'Operator in cleanroom gown working at pharmaceutical process equipment' },
   },
   {
@@ -127,7 +127,7 @@ export const industries: Industry[] = [
       { title: 'SS furniture', text: 'Crevice-free trolleys, racks and workstations.' },
       { title: 'QC labs', text: 'Laboratory furniture and fume hoods.' },
     ],
-    products: ['mist-shower', 'air-shower', 'cleanroom-doors', 'stainless-steel-modular-furniture', 'ss-workstations', 'fume-hoods'],
+    products: ['mist-shower', 'air-shower', 'cleanroom-doors', 'ss-trolleys', 'ss-workstations', 'fume-hoods'],
     image: { src: '/assets/products/stainless-steel-modular-furniture.webp', alt: 'Stainless steel trolleys, racks and cabinets' },
   },
   {

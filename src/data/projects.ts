@@ -52,7 +52,7 @@ export const projects: Project[] = [
     status: 'reference-imagery',
     summary: 'Brochure imagery of long stainless steel benches with integrated sinks and overhead shelving.',
     image: { src: '/assets/manufacturing/stainless-steel-lab-benches.webp', alt: 'Stainless steel laboratory benches' },
-    products: ['ss-workstations', 'stainless-steel-modular-furniture'],
+    products: ['ss-workstations', 'ss-wall-bench'],
   },
   {
     slug: 'ss-modular-furniture-range',
@@ -61,7 +61,7 @@ export const projects: Project[] = [
     status: 'reference-imagery',
     summary: 'Brochure imagery of the stainless steel modular furniture range.',
     image: { src: '/assets/products/stainless-steel-modular-furniture.webp', alt: 'Stainless steel trolleys, cabinets and racks' },
-    products: ['ss-trolleys', 'ss-storage-cabinets', 'ss-modular-shelving-storage'],
+    products: ['ss-trolleys', 'ss-glassware-storage-cabinet', 'ss-modular-shelving-storage'],
   },
   {
     slug: 'cleanroom-entry-systems',

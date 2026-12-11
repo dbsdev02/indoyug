@@ -10,17 +10,14 @@ const D = '/assets/products/ss';
 type SSInput = Omit<Product, 'id' | 'category' | 'source' | 'image' | 'gallery' | 'datasheetUrl'> & {
   /** Caption for the main photo (alt text). */
   photo: string;
-  /** Extra detail photos cropped from the datasheet, in order: `${slug}-detail-N.webp`. */
-  details?: string[];
 };
 
 const FINISH: Specification = { label: 'Finish options', value: 'Brushed satin (standard)\nMirror polish (on request)' };
 
-function ss({ photo, details = [], ...p }: SSInput): Product {
+function ss({ photo, ...p }: SSInput): Product {
   const main: ImageAsset = { src: `${D}/${p.slug}.webp`, alt: photo };
   const gallery: ImageAsset[] = [
     main,
-    ...details.map((d, i) => ({ src: `${D}/${p.slug}-detail-${i + 1}.webp`, alt: `${p.name}: ${d}`, caption: d })),
     { src: `${D}/${p.slug}-datasheet.webp`, alt: `${p.name} datasheet — overview, features, technical specifications and dimensions`, caption: 'Product datasheet' },
   ];
   return { ...p, id: `p-${p.slug}`, category: 'ss-modular-furniture', source: 'brochure-detailed', image: main, gallery };
@@ -31,7 +28,6 @@ export const ssProducts: Product[] = [
     slug: 'cross-over-bench',
     name: 'Crossover Bench – SS 304',
     photo: 'Stainless steel crossover bench with open pass-over shelf',
-    details: ['Smooth top with rounded edge', 'Pass-over opening', 'Cleanable base with skirting'],
     shortDescription: 'Pass-over bench in SS 304 for controlled material transfer between classified cleanroom areas.',
     description: [
       'IndoYug Crossover Bench is a robust and hygienic pass-over unit designed for controlled material transfer between two classified areas (e.g. Grade A / B / C / D).',
@@ -69,7 +65,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-workstations',
     name: 'SS Work Table – SS 304',
     photo: 'Stainless steel work table with square tube frame and cross bracing',
-    details: ['Table top edge (hygienic)', 'Welded joint (clean finish)', 'Adjustable leveling foot'],
     shortDescription: 'Sturdy, hygienic SS 304 work table for laboratory, pharma and cleanroom use.',
     description: [
       'IndoYug SS Work Table is a sturdy, hygienic and long-life workstation designed for laboratories, pharmaceutical, biotech and cleanroom facilities.',
@@ -107,7 +102,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-glassware-storage-cabinet',
     name: 'Glassware Storage Cabinet – SS 304',
     photo: 'Stainless steel glassware storage cabinet with toughened glass double doors',
-    details: ['Interior with adjustable SS 304 shelves', 'Adjustable SS 304 shelf (multiple levels)'],
     shortDescription: 'SS 304 cabinet with full-view toughened glass doors for safe, dust-free glassware storage.',
     description: [
       'IndoYug Glassware Storage Cabinet (SS 304) is a robust and spacious solution for safe, organised and dust-free storage of laboratory glassware such as beakers, flasks, volumetric ware and other lab accessories.',
@@ -185,7 +179,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-slotted-angle-racks',
     name: 'Slotted Angle Rack – SS 304',
     photo: 'Stainless steel slotted angle rack with adjustable shelves',
-    details: ['SS 304 slotted angle joint', 'Shelf fixing (SS 304)', 'Slotted angle profile (SS 304)', 'Adjustable leveller (SS 304)'],
     shortDescription: 'Modular, knock-down SS 304 storage rack with adjustable shelf heights.',
     description: [
       'IndoYug Slotted Angle Rack – SS 304 is a durable, corrosion-resistant and hygienic modular storage rack made entirely from Stainless Steel 304 (AISI 304).',
@@ -269,7 +262,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-file-storage-cabinet',
     name: 'File Storage Cabinet – SS 304',
     photo: 'Stainless steel file storage cabinet with toughened glass doors',
-    details: ['Interior with adjustable stainless steel shelves', 'Adjustable SS 304 shelf (multiple level)'],
     shortDescription: 'Modular SS 304 cabinet for safe, organised storage of files, documents and records.',
     description: [
       'IndoYug File Storage Cabinet – SS 304 is a robust and modular storage solution made from premium Stainless Steel 304 (AISI 304) for safe, organised storage of files, documents and records.',
@@ -390,7 +382,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-apron-uv-cabinet',
     name: 'Apron UV Cabinet – SS 304',
     photo: 'Stainless steel apron UV cabinet with glass doors and UV-C lamps',
-    details: ['Internal view – UV operation'],
     shortDescription: 'SS 304 storage cabinet with built-in UV-C (254 nm) disinfection for aprons, gowns and PPE.',
     description: [
       'IndoYug Apron UV Cabinet is a stainless steel storage cabinet with an integrated UV-C disinfection system.',
@@ -590,7 +581,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-stools-and-chairs',
     name: 'SS Laboratory Stool – SS 304',
     photo: 'Height-adjustable stainless steel laboratory stool with foot ring and caster wheels',
-    details: ['SS 304 seat (round edge)', 'Height adjustment lever', 'Foot ring (SS 304)', 'Caster wheel (SS structure, PU)'],
     shortDescription: 'Height-adjustable SS 304 stool with gas lift, foot ring and 5-star caster base for cleanroom, pharma and lab use.',
     description: [
       'IndoYug SS Laboratory Stool is a durable, hygienic and height-adjustable seating solution designed for laboratories, pharmaceutical, biotech and cleanroom environments.',
@@ -630,7 +620,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-anti-vibration-table',
     name: 'Anti-Vibration Table – SS 304',
     photo: 'Anti-vibration table with granite top and stainless steel frame',
-    details: ['Granite top', 'Vibration isolation pad', 'Adjustable leveler (SS 304 with rubber base)', 'SS 304 frame (brushed finish)'],
     shortDescription: 'Rigid, vibration-isolated SS 304 table with granite top for precision balances and analytical instruments.',
     description: [
       'IndoYug Anti-Vibration Table is a rigid and vibration-isolated work table specially designed for precision balancing instruments, analytical instruments and other high-sensitivity laboratory equipment.',
@@ -665,7 +654,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-chemical-storage-cabinet',
     name: 'Chemical Storage Cabinet – SS 304',
     photo: 'Stainless steel chemical storage cabinet with glass doors and ventilation louvres',
-    details: ['Interior with SS 304 spill tray shelves', 'SS 304 spill tray shelf (raised edge 25 – 50 mm)'],
     shortDescription: 'Corrosion-resistant SS 304 cabinet with spill-tray shelves and ventilation for chemicals, reagents and solvents.',
     description: [
       'IndoYug Chemical Storage Cabinet – SS 304 is a premium, corrosion-resistant and easy-to-clean storage solution for laboratory chemicals, reagents and solvents.',
@@ -747,7 +735,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-mobile-locker',
     name: 'Mobile Locker – 52 Door, SS 304',
     photo: 'Stainless steel 52-door mobile phone locker with numbered doors and key locks',
-    details: ['Individual mobile compartment with key lock (SS 304)'],
     shortDescription: 'Secure SS 304 mobile phone storage locker with 52 numbered, individually locked doors for controlled areas.',
     description: [
       'IndoYug Mobile Locker – 52 Door (SS 304) is a secure, hygienic and corrosion-resistant storage solution designed for controlled areas such as laboratories, cleanrooms, pharma, food, electronics and industrial facilities.',
@@ -863,7 +850,6 @@ export const ssProducts: Product[] = [
     slug: 'ss-trolleys',
     name: 'SS Trolley – SS 304',
     photo: 'Two-shelf stainless steel trolley with round pipe handles and swivel castors',
-    details: ['Top view (750 × 500 mm)', 'Handle detail (SS round pipe)', '4" (100 mm) swivel castor wheel (2 with brake)'],
     shortDescription: 'Two-shelf SS 304 trolley in round pipe and sheet, with heavy-duty castors for smooth material movement.',
     description: [
       'IndoYug SS Trolley is made with SS round pipe and SS sheet in Stainless Steel 304, with two shelves and a mirror finish.',
@@ -887,7 +873,7 @@ export const ssProducts: Product[] = [
       { label: 'Finish', value: 'Mirror finish' },
     ],
     materials: 'SS 304 round pipe (Ø 25 mm) and 1.0 mm SS 304 sheet, mirror finish.',
-    relatedProducts: ['ss-slotted-angle-racks', 'ss-workstations', 'stainless-steel-modular-furniture'],
+    relatedProducts: ['ss-slotted-angle-racks', 'ss-workstations', 'ss-trolleys'],
     industries: ['pharmaceutical-biotech', 'cleanroom-facilities', 'food-beverage', 'hospital-laboratories'],
     keywords: ['trolley', 'SS trolley', 'stainless steel trolley'],
   }),

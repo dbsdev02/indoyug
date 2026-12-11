@@ -24,7 +24,7 @@ const ENDPOINT = (import.meta.env.VITE_ENQUIRY_ENDPOINT as string | undefined)?.
  * to that one inbox), so it is safe in a VITE_ variable. Used when no custom
  * ENDPOINT is set.
  */
-const WEB3FORMS_KEY = (import.meta.env.VITE_WEB3FORMS_KEY as string | undefined)?.trim();
+const WEB3FORMS_KEY = (import.meta.env.VITE_WEB3FORMS_KEY as string | undefined)?.trim() || '9151122b-062c-43da-9d62-e013e1b8527e';
 
 export const enquiryConfigured = Boolean(ENDPOINT || WEB3FORMS_KEY);
 

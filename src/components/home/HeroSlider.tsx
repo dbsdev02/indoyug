@@ -49,7 +49,7 @@ const slides: Slide[] = [
     title: 'Crevice-free SS 304 / 316L modular furniture',
     text: 'Fully welded, polished trolleys, cabinets, racks and workstations — factory tested before dispatch.',
     primary: { label: 'Manufacturing capabilities', to: '/manufacturing' },
-    secondary: { label: 'SS furniture range', to: '/products/stainless-steel-modular-furniture' },
+    secondary: { label: 'SS furniture range', to: '/products?category=ss-modular-furniture' },
   },
   {
     image: '/assets/hero/hero-turnkey-facility.webp',

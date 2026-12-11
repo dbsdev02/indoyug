@@ -38,6 +38,8 @@ const REDIRECTS = {
   '/products/cleanroom-hvac-systems': '/products/cleanroom-systems',
   '/products/mobile-storage-units': '/products/mobile-trolley',
   '/products/ducting-and-accessories': '/products/cleanroom-doors',
+  '/products/stainless-steel-modular-furniture': '/products?category=ss-modular-furniture',
+  '/products/ss-storage-cabinets': '/products?category=ss-modular-furniture',
 };
 
 function loadEnv() {

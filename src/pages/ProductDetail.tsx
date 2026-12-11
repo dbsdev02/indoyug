@@ -20,8 +20,8 @@ export default function ProductDetail() {
   const cat = getCategory(product.category)!;
   const crumbs = [{ label: 'Products', href: '/products' }, { label: cat.name, href: `/products?category=${cat.id}` }, { label: product.name }];
   const media = getDatasheetMedia(product.slug);
-  // Product photos and datasheets first, then the component close-ups from the datasheets.
-  const gallery = [...(product.gallery.length ? product.gallery : product.image ? [product.image] : []), ...(media?.components ?? [])];
+  // Only the main product photo is shown (no extra gallery / close-up images).
+  const gallery = product.image ? [product.image] : product.gallery.slice(0, 1);
   const path = `/products/${product.slug}`;
 
   // Product schema only with real data: name, description, image, brand. No price/rating.
@@ -89,7 +89,7 @@ export default function ProductDetail() {
               ) : media ? (
                 <a href="#specifications" className="mt-4 flex items-center gap-3 rounded border border-surface-line p-4 hover:border-brand-500">
                   <ClipboardList className="h-5 w-5 text-brand-500" aria-hidden />
-                  <span className="flex-1"><span className="block font-semibold">Technical data sheet</span><span className="text-sm text-steel">Specifications, standard dimensions{media.airflow.length ? ', airflow diagram' : ''} and components below</span></span>
+                  <span className="flex-1"><span className="block font-semibold">Technical data sheet</span><span className="text-sm text-steel">Specifications, standard dimensions{media.airflow.length ? ' and airflow diagram' : ''} below</span></span>
                 </a>
               ) : (
                 <Link to={`/request-a-quote?product=${product.slug}`} className="mt-4 flex items-center gap-3 rounded border border-dashed border-surface-line p-4 hover:border-brand-500">
