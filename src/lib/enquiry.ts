@@ -75,10 +75,12 @@ async function submitWeb3Forms(kind: EnquiryKind, data: Record<string, unknown>,
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 20000);
   try {
+    // FormData (as in the Web3Forms docs) — a "simple" request, so no CORS preflight.
+    const body = new FormData();
+    for (const [k, v] of Object.entries(payload)) body.append(k, v);
     const res = await fetch('https://api.web3forms.com/submit', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(payload),
+      body,
       signal: controller.signal,
     });
     const json = (await res.json().catch(() => null)) as { success?: boolean; message?: string } | null;
