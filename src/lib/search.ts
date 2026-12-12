@@ -21,7 +21,7 @@ interface Entry extends Omit<SearchResult, 'score'> {
 
 const pages: Omit<Entry, 'haystack' | 'titleLc'>[] = [
   { type: 'Page', title: 'About Indoyug', description: 'Company overview, capabilities and expertise.', href: '/about-us' },
-  { type: 'Page', title: 'Manufacturing capabilities', description: 'Stainless-steel fabrication, assembly, inspection and FAT.', href: '/manufacturing' },
+  { type: 'Page', title: 'Manufacturing capabilities', description: 'Stainless steel furniture, cleanroom equipment, inspection and FAT.', href: '/manufacturing' },
   { type: 'Page', title: 'Turnkey projects', description: 'Cleanroom and laboratory turnkey projects under one roof.', href: '/turnkey-projects' },
   { type: 'Page', title: 'Quality assurance', description: 'Factory testing, FAT documentation and calibration records.', href: '/quality' },
   { type: 'Page', title: 'Request a quote', description: 'Send a B2B enquiry with specifications and drawings.', href: '/request-a-quote' },

@@ -33,8 +33,8 @@ const process = [
 ];
 
 const capabilities = [
-  { icon: Factory, title: 'Stainless steel fabrication', text: 'Crevice-free, fully welded SS 304 / 316L furniture with mirror or matte polished finishes.' },
-  { icon: Wind, title: 'Cleanroom equipment assembly', text: 'Air showers, mist showers, pass boxes, LAF units and biosafety cabinets.' },
+  { icon: Factory, title: 'Stainless steel furniture', text: 'Crevice-free, fully welded SS 304 / 316L furniture with mirror or matte polished finishes.' },
+  { icon: Wind, title: 'Cleanroom equipment', text: 'Air showers, mist showers, pass boxes, LAF units and biosafety cabinets.' },
   { icon: Wrench, title: 'Modular laboratory furniture', text: 'Benches, sink units, fume hoods, storage and anti-vibration tables.' },
   { icon: ClipboardCheck, title: 'Testing & documentation', text: 'Factory testing with FAT documentation and calibration records.' },
 ];

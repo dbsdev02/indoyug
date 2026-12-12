@@ -45,7 +45,7 @@ const slides: Slide[] = [
   {
     image: '/assets/hero/hero-stainless-steel-cleanroom.webp',
     position: 'object-center',
-    eyebrow: 'Stainless steel fabrication',
+    eyebrow: 'Stainless steel furniture',
     title: 'Crevice-free SS 304 / 316L modular furniture',
     text: 'Fully welded, polished trolleys, cabinets, racks and workstations — factory tested before dispatch.',
     primary: { label: 'Manufacturing capabilities', to: '/manufacturing' },
